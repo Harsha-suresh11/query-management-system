@@ -1,0 +1,11 @@
+query_id,mail_id,mobile_number,query_heading,query_description,status,query_created_time,query_closed_time
+1,john.doe@example.com,9876543210,Login Issue,Unable to login to my account. Getting password error even with correct credentials.,Closed,2025-11-20 10:30:00,2025-11-20 14:45:00
+2,sarah.smith@example.com,9123456789,Payment Failed,My payment transaction failed but amount was deducted from my account.,Open,2025-11-22 09:15:00,
+3,mike.wilson@example.com,8765432109,Refund Request,I want to request a refund for order #12345. Product received was damaged.,InProgress,2025-11-23 11:20:00,
+4,emma.brown@example.com,7654321098,Account Verification,Need help with account verification process. Not receiving OTP.,Open,2025-11-24 08:45:00,
+5,david.lee@example.com,6543210987,Feature Request,Can you add dark mode to the application?,Open,2025-11-25 14:30:00,
+6,lisa.garcia@example.com,5432109876,Password Reset,Unable to reset my password. Reset link is not working.,Closed,2025-11-21 16:00:00,2025-11-21 17:30:00
+7,robert.martinez@example.com,4321098765,Subscription Cancellation,How do I cancel my premium subscription?,InProgress,2025-11-26 10:00:00,
+8,jennifer.anderson@example.com,3210987654,Data Export,Need to export all my data from the platform.,Open,2025-11-26 12:30:00,
+9,michael.taylor@example.com,2109876543,Integration Issue,API integration not working properly. Getting 500 error.,Open,2025-11-27 09:00:00,
+10,jessica.thomas@example.com,1098765432,Account Deletion,I want to delete my account permanently.,Open,2025-11-27 11:15:00,
